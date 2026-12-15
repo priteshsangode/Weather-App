@@ -9,8 +9,7 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    /* background:linear-gradient(#9e7ddc,#bc97d9); */
-    background: url('/images/bg.jpg');
+    background: url('./images/bg.jpg');
     background-size: cover;
     background-position: center;
     backdrop-filter: blur(15px);
