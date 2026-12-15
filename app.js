@@ -126,40 +126,40 @@ async function getWeather() {
 
         if (weatherCode === 0) {
         description = "Clear Sky";
-        icon = isDay ? "./images/clear-day.svg" : "./images/clear-night.svg";
+        icon = isDay ? "clear-day.svg" : "clear-night.svg";
         }
         else if ([1, 2, 3].includes(weatherCode)) {
             description = "Cloudy";
-            icon = isDay ? "./images/cloudy.svg" : "./images/partly-cloudy-night.svg";
+            icon = isDay ? "cloudy.svg" : "partly-cloudy-night.svg";
         }
        else if ([45, 48].includes(weatherCode)) {
        description = "Foggy";
-       icon = "./images/mist.svg";
+       icon = "mist.svg";
        }
        else if ([51, 53, 55, 56, 57].includes(weatherCode)) {
        description = "Drizzle";
-       icon = isDay ? "./images/partly-cloudy-day-drizzle.svg" : "./images/partly-cloudy-night-drizzle.svg";
+       icon = isDay ? "partly-cloudy-day-drizzle.svg" : "partly-cloudy-night-drizzle.svg";
        }
        else if ([61, 63, 65, 66, 67, 80, 81, 82].includes(weatherCode)) {
        description = "Rainy";
-       icon = "./images/rain.svg";
+       icon = "rain.svg";
        }
        else if ([71, 73, 75, 77, 85, 86].includes(weatherCode)) {
        description = "Snow";
-       icon = "./images/snow.svg";
+       icon = "snow.svg";
        }
        else if ([95, 96, 99].includes(weatherCode)) {
        description = "Thunderstorm";
-       icon = "./images/thunderstorms.svg";
+       icon = "thunderstorms.svg";
        }
        else {
        description = "Weather Unavailable";
-       icon = "./images/clear-day.svg";
+       icon = "clear-day.svg";
        }
 
         document.getElementById("desc").innerText = description;
 
-        document.getElementById("icon").src = `/images/${icon}`;
+        document.getElementById("icon").src = `./images/${icon}`;
 
 
         // STEP 5: Show weather screen
